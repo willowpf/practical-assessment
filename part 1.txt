@@ -1,0 +1,35 @@
+1. Classification Basics
+
+a. Classification predicts discrete class labels (e.g., spam/not spam); regression predicts continuous values (e.g., house price).
+
+
+b.
+Binary: Email spam detection, tumor malignant/benign.
+Multiclass: Handwritten digit recognition (0–9), animal species identification.
+
+c.
+Accuracy: (TP+TN)/Total — overall correctness.
+Precision: TP/(TP+FP) — correctness of positive predictions.
+Recall: TP/(TP+FN) — coverage of actual positives.
+F1 Score: Harmonic mean of precision and recall.
+Confusion Matrix: Table showing TP, TN, FP, FN counts.
+
+
+2. Logistic Regression
+
+a. It predicts probabilities of class membership (discrete outcomes), not continuous values.
+
+b. Sigmoid maps linear output to [0,1] probability, enabling classification.
+
+c.
+Advantages: Interpretable, efficient, outputs probabilities.
+Disadvantages: Assumes linear decision boundary, struggles with non-linear patterns.
+
+
+
+3. K-Nearest Neighbors (KNN)
+
+a. Non-parametric: No fixed model structure; lazy: No training phase—learns at prediction time.
+b. Steps: (1) Compute distances to all training points, (2) Select k nearest, (3) Assign majority class.
+c. Small K: Sensitive to noise, high variance. Large K: Smoother decision boundary, may oversimplify (high bias).
+d. KNN uses distance metrics—features on larger scales dominate; scaling ensures fair contribution.
